@@ -1,0 +1,11 @@
+{
+  "name": "m3-w3-d2-homework",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "sass": "^1.80.0"
+  },
+  "scripts": {
+    "watch": "sass --watch scss:css"
+  }
+}
